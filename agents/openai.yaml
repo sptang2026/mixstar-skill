@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mixstar 电影同框"
+  short_description: "上传人像，选择电影、主演或小众配角与场景，用自己的 Agent 生成电影同框照"
+  default_prompt: "用 $mixstar 根据我的照片，先让我选电影，再选同框角色，然后给我五个场景、自定义和盲盒选项，再调用当前可用的生图工具生成电影同框照。"
